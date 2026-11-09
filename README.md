@@ -1,12 +1,18 @@
 <div align="center">
 
-  <!-- 3D ANIMATED PROJECT ICON -->
-  <a href="https://github.com/OPSHARP/KRIDO">
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="95" height="95" alt="KRIDO Kids Games 3D Icon" />
+  <!-- OFFICIAL APP LOGO -->
+  <a href="https://play.google.com/store/apps/details?id=com.krido.kidsapp" target="_blank">
+    <img src="assets/art/app_icon.png" width="110" height="110" alt="KRIDO Kids Games Logo" style="border-radius: 24px;" />
   </a>
 
   <h1>KRIDO Kids Games</h1>
   <p><b>🎮 28+ Wholesome Early Learning Offline Mini-Games</b></p>
+
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.krido.kidsapp" target="_blank">
+      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="75" />
+    </a>
+  </p>
 
   <!-- 3D TECH STACK CARDS -->
   <p align="center">
